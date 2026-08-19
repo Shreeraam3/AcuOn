@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results: AcuOn</title>
+<meta name="description" content="Reference acupressure points matched to your symptom, with locations, technique, and sourcing.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-128.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header wrap">
+  <a class="brand" href="index.html">
+    <svg class="brand__pulse" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M0,50 L34,50 L40,42 L46,50 L52,50 L58,42 L64,50 L70,50 L80,50 L90,6 L100,94 L110,50 L118,36 L128,50 L200,50"/>
+    </svg>
+    <span class="brand__text">
+      <span class="brand__wordmark">AcuOn</span>
+      <span class="brand__tagline">One Touch Solutions</span>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="index.html" aria-current="page">Search</a>
+    <a href="about.html">About</a>
+    <a href="sources.html">Sources</a>
+    <a href="creator.html">Creator</a>
+  </nav>
+</header>
+
+<main>
+  <section class="results-topbar wrap">
+    <form class="search-form" action="results.html" method="get" role="search">
+      <label for="symptom-input" class="sr-only">Search a symptom</label>
+      <input
+        type="text"
+        id="symptom-input"
+        name="q"
+        class="search-input"
+        placeholder="e.g. headache, fever, stomach pain…"
+        list="symptom-suggestions"
+        autocomplete="off"
+      >
+      <datalist id="symptom-suggestions"></datalist>
+      <button type="submit" class="search-submit">Search</button>
+    </form>
+    <div class="chips" id="chips" aria-label="Common symptoms"></div>
+  </section>
+
+  <section class="wrap" id="prompt-state" hidden>
+    <div class="empty-state">
+      <h1>What are you feeling?</h1>
+      <p>Search above or tap a common symptom to see its reference points.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="empty-state" hidden>
+    <div class="empty-state">
+      <h1>No exact match for <span id="empty-query"></span></h1>
+      <p>Try a simpler word, like "headache" instead of "pounding head pain," or pick one of the common symptoms above.</p>
+    </div>
+  </section>
+
+  <section class="wrap results-layout" id="results-content" hidden>
+    <div class="results-layout__sidebar" id="diagram-sidebar">
+      <div class="diagram-block" id="front-diagram-block">
+        <p class="diagram-block__label">Front view</p>
+        <div id="front-diagram"></div>
+      </div>
+      <div class="diagram-block" id="back-diagram-block" hidden>
+        <p class="diagram-block__label">Back view</p>
+        <div id="back-diagram"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="results__meta">
+        <h1 id="results-title"></h1>
+        <span class="results__count" id="results-count"></span>
+      </div>
+      <p class="results__note" id="results-note"></p>
+
+      <div class="card-grid" id="card-grid"></div>
+
+      <div class="more-toggle-row" id="more-toggle-row" hidden>
+        <button type="button" class="more-toggle" id="more-toggle" aria-expanded="false">Show more</button>
+        <div class="card-grid more-points" id="more-points"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="disclaimer">
+  <div class="wrap">
+    <span class="disclaimer__mark" aria-hidden="true">⚠</span>
+    <p><strong>Not medical advice.</strong> AcuOn is an educational reference for traditional acupressure points. It doesn't diagnose, treat, or replace care from a qualified clinician. Points, locations, and the body diagram are simplified for illustration and aren't anatomically exact. Seek urgent medical care for severe, sudden, or worsening symptoms, including high fever, chest pain, severe abdominal pain, or a headache described as the worst of your life.</p>
+  </div>
+</div>
+
+<footer class="site-footer wrap">
+  <span>AcuOn: One Touch Solutions.</span>
+  <nav aria-label="Footer">
+    <a href="about.html">About</a>
+    <a href="sources.html">Sources</a>
+    <a href="creator.html">Creator</a>
+  </nav>
+</footer>
+
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="results.js"></script>
+</body>
+</html>

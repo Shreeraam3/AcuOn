@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About: AcuOn</title>
+<meta name="description" content="What AcuOn is, how its symptom matching works, and who it's for.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-128.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header wrap">
+  <a class="brand" href="index.html">
+    <svg class="brand__pulse" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M0,50 L34,50 L40,42 L46,50 L52,50 L58,42 L64,50 L70,50 L80,50 L90,6 L100,94 L110,50 L118,36 L128,50 L200,50"/>
+    </svg>
+    <span class="brand__text">
+      <span class="brand__wordmark">AcuOn</span>
+      <span class="brand__tagline">One Touch Solutions</span>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="index.html">Search</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="sources.html">Sources</a>
+    <a href="creator.html">Creator</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero wrap wrap--narrow">
+    <p class="page-hero__eyebrow">About</p>
+    <h1>A reference, not a diagnosis.</h1>
+    <p class="lede">AcuOn takes a symptom you describe and returns the acupressure points traditionally associated with it: where each one sits on the body, how it's typically pressed, and what to be careful of.</p>
+  </section>
+
+  <section class="wrap wrap--narrow">
+    <div class="prose">
+      <h2>What it does</h2>
+      <p>Type a symptom in your own words, or tap one of the common ones on the search page. AcuOn checks it against a curated set of symptom-to-point mappings and shows you the most relevant matches first (the "optimal" picks), with the option to see every other reference point tied to that symptom if you want the fuller picture.</p>
+      <p>Each result includes the point's traditional name and meaning, exactly where to find it on the body, how it's typically pressed, any cautions worth knowing, and the source the information is drawn from. A front-view diagram (and a back-view one, for the handful of points that actually sit on the back of the body) shows roughly where each point lights up.</p>
+
+      <h2>How the matching works</h2>
+      <p>There's no external database or account behind the scenes. The whole reference set is bundled with the site and the matching runs in your browser. Your search is checked against each symptom's label first, then its list of everyday phrasings ("can't sleep," "stuffy nose," and so on), so plain language works even when it doesn't match a medical term exactly.</p>
+
+      <h2>Why "optimal" results</h2>
+      <p>Most symptoms in the reference set have four or five associated points. Rather than dropping all of them on you at once, AcuOn leads with the two or three most commonly cited points for that symptom and tucks the rest behind a "show more" toggle, enough to act on immediately, with the complete reference one click away.</p>
+
+      <h2>What it isn't</h2>
+      <p>AcuOn doesn't diagnose conditions, recommend treatment, or replace a conversation with a clinician. Acupressure and acupuncture are traditional practices; this site presents commonly cited reference information about them, not a claim that they're a proven treatment for any condition. See the disclaimer on every page, and the <a href="sources.html">Sources</a> page for exactly where the information comes from.</p>
+    </div>
+  </section>
+</main>
+
+<div class="disclaimer">
+  <div class="wrap">
+    <span class="disclaimer__mark" aria-hidden="true">⚠</span>
+    <p><strong>Not medical advice.</strong> AcuOn is an educational reference for traditional acupressure points. It doesn't diagnose, treat, or replace care from a qualified clinician. Points, locations, and the body diagram are simplified for illustration and aren't anatomically exact. Seek urgent medical care for severe, sudden, or worsening symptoms, including high fever, chest pain, severe abdominal pain, or a headache described as the worst of your life.</p>
+  </div>
+</div>
+
+<footer class="site-footer wrap">
+  <span>AcuOn: One Touch Solutions.</span>
+  <nav aria-label="Footer">
+    <a href="about.html">About</a>
+    <a href="sources.html">Sources</a>
+    <a href="creator.html">Creator</a>
+  </nav>
+</footer>
+
+</body>
+</html>

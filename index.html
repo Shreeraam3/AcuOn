@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AcuOn: find the pressure point for your symptom</title>
+<meta name="description" content="AcuOn maps everyday symptoms like headache, fever, and stomach pain to reference acupressure points, with locations, technique, and sourcing.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-128.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header wrap">
+  <a class="brand" href="index.html">
+    <svg class="brand__pulse" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M0,50 L34,50 L40,42 L46,50 L52,50 L58,42 L64,50 L70,50 L80,50 L90,6 L100,94 L110,50 L118,36 L128,50 L200,50"/>
+    </svg>
+    <span class="brand__text">
+      <span class="brand__wordmark">AcuOn</span>
+      <span class="brand__tagline">One Touch Solutions</span>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="index.html" aria-current="page">Search</a>
+    <a href="about.html">About</a>
+    <a href="sources.html">Sources</a>
+    <a href="creator.html">Creator</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="home-hero wrap">
+    <div class="home-hero__inner">
+      <div class="brand brand--hero" aria-hidden="true">
+        <svg class="brand__pulse" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0,50 L34,50 L40,42 L46,50 L52,50 L58,42 L64,50 L70,50 L80,50 L90,6 L100,94 L110,50 L118,36 L128,50 L200,50"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__wordmark">AcuOn</span>
+          <span class="brand__tagline">One Touch Solutions</span>
+        </span>
+      </div>
+      <p class="home-hero__eyebrow">Symptom → pressure point reference</p>
+      <h1>Tell it where it hurts.<br><em>Find the point.</em></h1>
+      <p class="lede">Type a symptom, such as headache, fever, or stomach pain, and AcuOn matches it against a reference set of acupressure points: where they are, how to use them, and where the information comes from.</p>
+
+      <form class="search-form" action="results.html" method="get" role="search">
+        <label for="symptom-input" class="sr-only">Search a symptom</label>
+        <input
+          type="text"
+          id="symptom-input"
+          name="q"
+          class="search-input"
+          placeholder="e.g. headache, fever, stomach pain…"
+          list="symptom-suggestions"
+          autocomplete="off"
+        >
+        <datalist id="symptom-suggestions">
+          <option value="Headache">
+          <option value="Fever">
+          <option value="Stomach pain">
+          <option value="Nausea / motion sickness">
+          <option value="Lower back pain">
+          <option value="Insomnia / trouble sleeping">
+          <option value="Stress / anxiety">
+          <option value="Toothache / jaw pain">
+          <option value="Menstrual cramps">
+          <option value="Cold & flu / congestion">
+          <option value="Fatigue / low energy">
+          <option value="Sinus pressure">
+          <option value="Eye strain">
+          <option value="Neck & shoulder tension">
+        </datalist>
+        <button type="submit" class="search-submit">Search</button>
+      </form>
+
+      <div class="chips" aria-label="Common symptoms">
+        <a class="chip" href="results.html?q=Headache">Headache</a>
+        <a class="chip" href="results.html?q=Fever">Fever</a>
+        <a class="chip" href="results.html?q=Stomach%20pain">Stomach pain</a>
+        <a class="chip" href="results.html?q=Nausea">Nausea</a>
+        <a class="chip" href="results.html?q=Insomnia">Insomnia</a>
+        <a class="chip" href="results.html?q=Stress">Stress / anxiety</a>
+        <a class="chip" href="results.html?q=Cold%20flu">Cold &amp; flu</a>
+        <a class="chip" href="results.html?q=Fatigue">Fatigue</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works wrap">
+    <div class="how-step">
+      <span class="how-step__num">1</span>
+      <h3>Describe what you feel</h3>
+      <p>Type it in plain words, since "can't sleep" and "insomnia" both work, or tap a common symptom.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-step__num">2</span>
+      <h3>We match it to points</h3>
+      <p>Your symptom is checked against a curated reference set and the most relevant points are ranked.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-step__num">3</span>
+      <h3>Get the how &amp; the why</h3>
+      <p>See each point's location, technique, cautions, and the source it's drawn from, with front and back diagrams included.</p>
+    </div>
+  </section>
+</main>
+
+<div class="disclaimer">
+  <div class="wrap">
+    <span class="disclaimer__mark" aria-hidden="true">⚠</span>
+    <p><strong>Not medical advice.</strong> AcuOn is an educational reference for traditional acupressure points. It doesn't diagnose, treat, or replace care from a qualified clinician. Points, locations, and the body diagram are simplified for illustration and aren't anatomically exact. Seek urgent medical care for severe, sudden, or worsening symptoms, including high fever, chest pain, severe abdominal pain, or a headache described as the worst of your life.</p>
+  </div>
+</div>
+
+<footer class="site-footer wrap">
+  <span>AcuOn: One Touch Solutions.</span>
+  <nav aria-label="Footer">
+    <a href="about.html">About</a>
+    <a href="sources.html">Sources</a>
+    <a href="creator.html">Creator</a>
+  </nav>
+</footer>
+
+</body>
+</html>
